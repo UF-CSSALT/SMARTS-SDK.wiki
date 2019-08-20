@@ -2,7 +2,7 @@
 The Whitebox runs on an Arduino Uno and shield PCB that plugs into the top of the Arduino. Version 2.3 of the shield circuit schematic is as follows:
 
 <p align = "center">
-    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/SB_dev/Documentation/Images/V2_3.png" alt = "V2_3 Schematic">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/V2_3.png" alt = "V2_3 Schematic">
 </p>
 
 
@@ -13,7 +13,7 @@ The Arduino is connected to three ports (J1-J3) which are in turn connected to t
 
 
 <p align = "center">
-    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/SB_dev/Documentation/Images/probes.jpg" alt = "Peripheral Devices">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/probes.jpg" alt = "Peripheral Devices">
     
 </p>
 <p align = "center">
@@ -52,7 +52,7 @@ The Arduino software is located in Arduino Sketch/SMARTSMC as SMARTSMC.ino. The 
 
 The software's flow is as follows:
 
-![Flowchart](https://github.com/UF-CSSALT/SMARTS-SDK/blob/SB_dev/Documentation/Images/SMARTSMCFlowChart.jpg)
+![Flowchart](https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/SMARTSMCFlowChart.jpg)
 
 #### Communication Standard
 The Arduino communicates with the computer using the [Serial](https://www.arduino.cc/reference/en/language/functions/communication/serial/) library. The baud rate for communication is 19200, which is reflected in both Microcontroller.cs and SMARTSMC.ino. The serial connection between the computer and Arduino is provided through the USB connection to the hub which is then plugged into the computer. 
@@ -88,11 +88,11 @@ Some of the command functions are already filled in and in use by the SMARTS SDK
 * Command9()
 	* Turn needle LED off
 
-The other commands can be implemented however the user desires. Unimplemented commands are marked with /*DO NOTHING*/ inside the function body.
+The other commands can be implemented however the user desires. Unimplemented commands are marked with /**DO NOTHING**/ inside the function body.
 
 
 #### Handshake
-To perform the [handshake](https://github.com/UF-CSSALT/SMARTS-SDK/blob/cba684e8caa03e8ccc930db534d8f68f944dcd38/SMARTS_SDK_BUILD_TEST_PROJECT/Assets/SMARTS%20SDK%20DLL%20COMPONENTS/Microcontroller.cs#L423-L463) between the computer and the Arduino the simulation first sends "-" to the Arduino. The Arduino sends ">" .
+To perform the handshake <!--[handshake](https://github.com/UF-CSSALT/SMARTS-SDK/blob/cba684e8caa03e8ccc930db534d8f68f944dcd38/SMARTS_SDK_BUILD_TEST_PROJECT/Assets/SMARTS%20SDK%20DLL%20COMPONENTS/Microcontroller.cs#L423-L463)--> between the computer and the Arduino the simulation first sends "-" to the Arduino. The Arduino sends ">" .
 
 **The Arduino *must* be on COM 5 to communicate successfully with the computer**
 
@@ -103,12 +103,8 @@ If the handshake is done, the main loop of the program will:
 * If no data has been received from Unity for the last 500ms, flash the LED.
 
 
-#### Handshake
-To perform the [handshake](https://github.com/UF-CSSALT/SMARTS-SDK/blob/cba684e8caa03e8ccc930db534d8f68f944dcd38/SMARTS_SDK_BUILD_TEST_PROJECT/Assets/SMARTS%20SDK%20DLL%20COMPONENTS/Microcontroller.cs#L423-L463) between the computer and the Arduino the simulation first sends "-" to the Arduino. The Arduino sends ">"
-
-
 ### Code
-The microcontroller file is located in Arduino Sketch/SMARTSMC as SMARTSMC.ino.
+The microcontroller file which is loaded onto the Arduino Uno is located in SMARTSMC/SMARTSMC.ino.
 
 
  
