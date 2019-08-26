@@ -12,7 +12,7 @@ To use the BlueScreenManager for its intended use of getting feedback on the use
 This is a singleton reference of the BlueScreenManager.cs script, providing access to it in any external scripts using the SMARTS_SDK namespace.
 
 ### Public Methods
-#### [void UpdateReferences()](https://github.com/DLizdas/SMARTS-SDK-build/blob/4f10b061a4a2dfa761262a3f006573cc5ced58e7/SMARTS_SDK_BUILD_TEST_PROJECT/Assets/SMARTS/Blue%20Screen%20Manager/BlueScreenManager.cs#L85-L128)
+#### void UpdateReferences()
 Sets various state booleans that track whether the ATC or MC (using their class references) are:
 - **Present**
 - **Enabled**

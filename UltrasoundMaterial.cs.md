@@ -7,6 +7,16 @@ The Ultrasound Material script defines the material that the ultrasound is rende
 To use the UltrasoundManager.cs script and access its functionality, any scripts must be using the SMARTS_SDK.Ultrasound namespace.
 
 
+### Public Enums
+
+#### RenderType
+The RenderType enumerator determines the type of surface that will be rendered. It has five possible states:
+* Normal : Simply render the color on the ultrasound screen.
+* Bone : Color on surface, with shadow.
+* Lung : Color on surface, with lung sliders and noise artifacts.
+* Texture1 : Perlin-like noise using texture settings 1.
+* Texture2 : Perlin-like noise using texture settings 2.
+
 ### Public Fields
 
 #### bool ShowOnUltrasound
@@ -41,15 +51,4 @@ Increments the hit counter.
 
 #### void LateUpdate()
 Resets the hit counter back to 0.
-
-
-### Public Enumerators
-
-#### RenderType
-The RenderType enumerator determines the type of surface that will be rendered. It has five possible states:
-* Normal : Simply render the color on the ultrasound screen.
-* Bone : Color on surface, with shadow.
-* Lung : Color on surface, with lung sliders and noise artifacts.
-* Texture1 : Perlin-like noise using texture settings 1.
-* Texture2 : Perlin-like noise using texture settings 2.
 

@@ -7,16 +7,20 @@ The Toast system is used for creating alert message boxes that are only shown on
 #### MonoBehaviour toastContext
 
 #### string toastMessage
+The message that the Toast will display.
 
 #### int toastDuration
+The duration of the Toast in seconds.
 
 #### Type toastType
 
 #### Gravity toastGravity
+The position of the Toast on the screen.
 
 #### int toastSize
+The size of the toast.
 
-#### Sound toastSound
+#### Sound toastSounds
 
 #### string textToSpeech
 
