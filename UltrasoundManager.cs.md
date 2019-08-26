@@ -7,8 +7,6 @@ The user interface provides easily scalable components useful when developing us
 #### SMARTS_SDK.Ultrasound
 To use the UltrasoundManager.cs script and access its functionality, any scripts must be using the SMARTS_SDK.Ultrasound namespace.
 
-***
-
 ### Static Fields
 
 #### UltrasoundManager.ME
