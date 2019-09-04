@@ -6,7 +6,6 @@
 - [Microcontroller.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/Microcontroller.cs)
 - [RecordManager.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/RecordManager.cs)
 - [Toast.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/Toast.cs)
-- [UltrasoundDataTexture.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/UltrasoundDataTexture.cs)
 - [UltrasoundManager.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/UltrasoundManager.cs)
 - [UltrasoundMaterial.cs](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/UltrasoundMaterial.cs)
 - [Whitebox](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/Whitebox)

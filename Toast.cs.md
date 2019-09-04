@@ -5,6 +5,7 @@ The Toast system is used for creating alert message boxes that are only shown on
 ### Public Fields
 
 #### MonoBehaviour toastContext
+The MonoBehavior object that is calling the Toast.
 
 #### string toastMessage
 The message that the Toast will display.
@@ -13,17 +14,19 @@ The message that the Toast will display.
 The duration of the Toast in seconds.
 
 #### Type toastType
+Determines the type of Toast using a Type enumerator.
 
 #### Gravity toastGravity
 The position of the Toast on the screen.
 
 #### int toastSize
-The size of the toast.
+The size of the Toast.
 
 #### Sound toastSounds
+Determines the sound of the Toast using the Sound enumerator.  
 
 #### string textToSpeech
-
+If text to speech is being used this string will be spoken by the Toast when it is displayed on the screen.
 
 ### Public Methods
 #### public ToastHolder(MonoBehaviour mContext, string mMessage, int mDuration, Type mType, int mSize, Gravity mGravity, Sound mSound, string mTTS)
