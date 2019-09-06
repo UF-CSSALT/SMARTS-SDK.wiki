@@ -27,20 +27,38 @@ The Arduino is connected to three ports (J1-J3) which are in turn connected to t
 Attached to each of these peripheral devices and their ports is the respective circuitry necessary for operation. There are certain commonalities between all ports: pin 1 is always connected to Vcc (5V) and pin 5 is always connected to ground. Furthermore, 10kΩ _pull down_ resistors are used throughout the design with digital and analog inputs.
 
 ##### TUI
-The TUI has a 10kΩ pull down resistor connected to pin 6 of the port. Pin 6 is connected to a push button switch (SPST) on board of the TUI. This allows the user to tell the microcontroller when they actually wish to change the camera input.
+The TUI has a 10kΩ pull down resistor connected to pin 6 of the port. Pin 6 is connected to a push button switch (SPST) on board of the TUI. This allows the user to tell the microcontroller when they actually wish to change the camera input. The TUI internal hardware is as follows:
+
+<p align = "center">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/TUI.png" alt = "TUI">
+    
+</p>
 
 ##### Ultrasound Probe
- The ultrasound uses two analog inputs  (A3 and A4) to determine when pressure is being applied to the probe's end. Each side of the probe contains a pressure sensor that varies voltage when pressure is applied.  The ultrasound screen will not display unless sufficient pressure is applied to both of the pressure sensors.
+The ultrasound uses two analog inputs  (A3 and A4) to determine when pressure is being applied to the probe's end. Each side of the probe contains a pressure sensor that varies voltage when pressure is applied.  The ultrasound screen will not display unless sufficient pressure is applied to both of the pressure sensors.
 
- ##### CVA/RA Needle
- The CVA/RA needle requires the use of the most external circuitry to function properly. A thumper motor connected to pin 5 is used to provide tactile feedback. The voltage rating of the thumper motor is 3.3V, but the Arduino outputs 5V. To drop this voltage to an appropriate level a LM3940 voltage regulator is used with bypass capacitors on the input and output to stabilize the resulting waveform. A flyback diode is included to handle the voltage spike that occurs after an inductive load's (in this case the motor) current supply is suddenly reduced by a significant amount. This can damage the micro-controller.
+<p align = "center">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/USProbe.png" alt = "Ultrasound Probe">
+    
+</p>
 
- A relay is used to turn the valve inside the needle on and off. The user will be able to fill the syringe with air when the valve is open and unable to fill the synrine when the valve is closed. This allows the program to simulate accessing a vein and filling the syringe with blood during a procedure. The relay is controlled by digital I/O pin 2 and connected to pin 2 of the needle peripheral header.     
 
+##### CVA/RA Needle
+The CVA/RA needle requires the use of the most external circuitry to function properly. A thumper motor connected to pin 5 is used to provide tactile feedback. The voltage rating of the thumper motor is 3.3V, but the Arduino outputs 5V. To drop this voltage to an appropriate level a LM3940 voltage regulator is used with bypass capacitors on the input and output to stabilize the resulting waveform. A flyback diode is included to handle the voltage spike that occurs after an inductive load's (in this case the motor) current supply is suddenly reduced by a significant amount. This can damage the micro-controller.
 
- #### Miscellaneous Components
- <!-- Not sure what this actually does, need to look in the code more to figure it out-->
- A status LED is connected to digital I/O pin 13 in series with a 470Ω resistor to limit current.
+A relay is used to turn the valve inside the needle on and off. The user will be able to fill the syringe with air when the valve is open and unable to fill the synrine when the valve is closed. This allows the program to simulate accessing a vein and filling the syringe with blood during a procedure. The relay is controlled by digital I/O pin 2 and connected to pin 2 of the needle peripheral header.     
+
+##### Power System
+The Whitebox is powered and grounded in the following manner. The yellow line is 12V, the red line is 5V, and the two black lines are ground. The 5V line and one of the ground lines are wired to the Arduino to ensure it is powered consistently even if the USB hub is unplugged.
+
+<p align = "center">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/WhiteBoxPower.png" alt = "White Box Power System">
+    
+</p>
+
+#### Miscellaneous Components
+<!-- Not sure what this actually does, need to look in the code more to figure it out-->
+A status LED is connected to digital I/O pin 13 in series with a 470Ω resistor to limit current.
 
 In V2.3 of the design a two input header was connected to the Arduino's Vin and ground pins. This should allow the board to be powered externally using a 5V source.
 
