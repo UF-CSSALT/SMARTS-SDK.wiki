@@ -48,6 +48,13 @@ The CVA/RA needle requires the use of the most external circuitry to function pr
 
 A relay is used to turn the valve inside the needle on and off. The user will be able to fill the syringe with air when the valve is open and unable to fill the synrine when the valve is closed. This allows the program to simulate accessing a vein and filling the syringe with blood during a procedure. The relay is controlled by digital I/O pin 2 and connected to pin 2 of the needle peripheral header.     
 
+The internal electronics of the CVA/RA are as follows:
+
+<p align = "center">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/Needle.png" alt = "CVA/RA Needle">
+    
+</p>
+
 ##### Power System
 The Whitebox is powered and grounded in the following manner. The yellow line is 12V, the red line is 5V, and the two black lines are ground. The 5V line and one of the ground lines are wired to the Arduino to ensure it is powered consistently even if the USB hub is unplugged.
 
