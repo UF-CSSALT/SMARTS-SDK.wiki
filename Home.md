@@ -13,7 +13,7 @@ The following SDK files are documented:
 
 The Whitebox documentation can be found [here](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/Whitebox).
 
-###### Documentation by Stephen Berkner and Andre Kazimierz Bigos
+###### Developed by Stephen Berkner and Andre Kazimierz Bigos
 
 
 
