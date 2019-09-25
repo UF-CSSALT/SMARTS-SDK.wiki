@@ -13,7 +13,8 @@ The following SDK files are documented:
 
 The Whitebox documentation can be found [here](https://github.com/UF-CSSALT/SMARTS-SDK/wiki/Whitebox).
 
-###### Developed by Stephen Berkner and Andre Kazimierz Bigos
+##### Lead Mechanical Engineer and Software Developer: Andre Bigos
+##### Lead Electrical Engineer and Hardware Developer: Stephen Berkner
 
 
 
