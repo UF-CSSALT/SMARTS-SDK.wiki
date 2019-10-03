@@ -9,7 +9,7 @@ The Whitebox runs on an Arduino Uno and shield PCB that plugs into the top of th
 The Arduino is connected to three ports (J1-J3) which are in turn connected to the peripheral interface devices. This includes:
 * TUI (Tangible User Interface) Camera Controller
 * Ultrasound Probe
-* CVA/RA Needle
+* SMMARTS Modular Needle
 
 
 <p align = "center">
@@ -43,15 +43,15 @@ The ultrasound uses two analog inputs  (A3 and A4) to determine when pressure is
 </p>
 
 
-##### CVA/RA Needle
-The CVA/RA needle requires the use of the most external circuitry to function properly. A thumper motor connected to pin 5 is used to provide tactile feedback. The voltage rating of the thumper motor is 3.3V, but the Arduino outputs 5V. To drop this voltage to an appropriate level a LM3940 voltage regulator is used with bypass capacitors on the input and output to stabilize the resulting waveform. A flyback diode is included to handle the voltage spike that occurs after an inductive load's (in this case the motor) current supply is suddenly reduced by a significant amount. This can damage the micro-controller.
+##### SMMARTS Modular Needle
+The SMMARTS Modular needle requires the use of the most external circuitry to function properly. A thumper motor connected to pin 5 is used to provide tactile feedback. The voltage rating of the thumper motor is 3.3V, but the Arduino outputs 5V. To drop this voltage to an appropriate level a LM3940 voltage regulator is used with bypass capacitors on the input and output to stabilize the resulting waveform. A flyback diode is included to handle the voltage spike that occurs after an inductive load's (in this case the motor) current supply is suddenly reduced by a significant amount. This can damage the micro-controller.
 
 A relay is used to turn the valve inside the needle on and off. The user will be able to fill the syringe with air when the valve is open and unable to fill the synrine when the valve is closed. This allows the program to simulate accessing a vein and filling the syringe with blood during a procedure. The relay is controlled by digital I/O pin 2 and connected to pin 2 of the needle peripheral header.     
 
 The internal construction of the SMMARTS modular needle is as follows:
 
 <p align = "center">
-    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/Needle.png" alt = "CVA/RA Needle">
+    <img src = "https://github.com/UF-CSSALT/SMARTS-SDK/blob/master/Documentation/Images/Needle.png" alt = "SMMARTS Modular Needle">
     
 </p>
 
