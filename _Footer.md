@@ -1,3 +1,3 @@
 <p align = "center">
-    SMARTS SDK 2019©
+    SMMARTS SDK 2019©
 </p>
