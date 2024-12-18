@@ -121,7 +121,8 @@ DivisorX1 1, DivisorY1 10, DivisorZ1 10, dampener1 0.8, texture1ColorGradient bl
 Temporalis:
 DivisorX1 1, DivisorY1 10, DivisorZ1 10, dampener1 0.8, texture1ColorGradient blend 333333 at location 84.1% to FFFFFF at location 100% 
 
-(legacy SDK version, pre 2019 algorithm)
+Settings used in the pre-2019 algorithm:
+
 Prostate: 
 Frequency1 0.18, DivisorX1 0.5, DivisorY1 0.5, DivisorZ1 0.5, Octaves1 2, Persistence1 1, Lacunarity1 0.5, dampener1 0.3, texture1ColorGradient blend 737373 at location 0% to 151515 at location 100%
 
